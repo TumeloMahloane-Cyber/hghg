@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register Account</title>
+
+    <link rel="stylesheet" type="text/css" href="styles/register.css">
+    <link rel="stylesheet" type="text/css" href="styles/general.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <div class="container">
+      <div class="form">
+        <div class="form_title">
+          <p class="title">Create Account!</p>
+        </div>
+
+        <div class="name_surname_fields">
+          <div class="name_section">
+            <p>Name:</p>
+            <input class="name_input js_name_input" type="text" required>
+          </div>
+
+          <div class="surname_section">
+            <p>Surname:</p>
+            <input class="surname_input js_surname_input" type="text" required>
+          </div>
+        </div>
+
+        <!-- Account Type Selection -->
+        <div class="role_section">
+          <p>Account Type:</p>
+          <div class="role_options">
+            <label class="role_option">
+              <input type="radio" name="user_role" value="tourist" class="js_role_tourist" checked> 
+              <span>Tourist</span>
+            </label>
+            <label class="role_option">
+              <input type="radio" name="user_role" value="business_owner" class="js_role_business"> 
+              <span>Business Owner</span>
+            </label>
+          </div>
+        </div>
+
+        <!-- Business Name Field (Hidden by default) -->
+        <div class="business_name_section js_business_name_section" style="display: none;">
+          <p>Business Name:</p>
+          <input class="business_name_input js_business_name_input" type="text" placeholder="e.g., Safari Adventures SA">
+        </div>
+
+        <div class="email_password_section">
+          <p>Email:</p>
+          <input class="email_input js_email_input" type="email" required>
+
+          <p>Password:</p>
+          <input class="password_input js_password_input" type="password" required>
+
+          <p>Confirm Password:</p>
+          <input class="confirm_password_input js_confirm_password_input" type="password" required>
+
+          <p class="log_in">
+            Already have an account? <a href="login.html">Log-in</a>
+          </p>
+        </div>
+
+        <div class="btn">
+          <button class="submit_button js_submit_button">Submit</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scripts at the bottom -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
+    <script src="Scripts/supabaseClient.js"></script>
+    <script src="Scripts/register.js"></script>
+  </body>
+</html>
